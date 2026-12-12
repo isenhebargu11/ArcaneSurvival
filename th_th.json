@@ -1,0 +1,13 @@
+{
+  "itemGroup.arcanesurvival.main": "Arcane Survival",
+  "item.arcanesurvival.mana_crystal": "คริสตัลมานา",
+  "item.arcanesurvival.fire_staff": "ไม้เท้าไฟ",
+  "item.arcanesurvival.ice_staff": "ไม้เท้าน้ำแข็ง",
+  "item.arcanesurvival.lightning_staff": "ไม้เท้าสายฟ้า",
+  "item.arcanesurvival.wind_staff": "ไม้เท้าลม",
+  "item.arcanesurvival.heal_staff": "ไม้เท้าฮีล",
+  "item.arcanesurvival.medkit": "ชุดปฐมพยาบาล",
+  "item.arcanesurvival.energy_ration": "เสบียงพลังงาน",
+  "block.arcanesurvival.crystal_ore": "แร่คริสตัลมานา",
+  "block.arcanesurvival.crystal_block": "บล็อกคริสตัลมานา"
+}

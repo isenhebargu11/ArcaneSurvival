@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "arcanesurvival",
+  "version": "${version}",
+  "name": "Arcane Survival",
+  "description": "Elemental staffs, mana crystals and survival gear for Fabric 1.21.4.",
+  "authors": ["Claude"],
+  "license": "CC0-1.0",
+  "icon": "assets/arcanesurvival/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.arcanesurvival.ArcaneSurvival"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

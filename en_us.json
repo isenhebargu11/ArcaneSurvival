@@ -1,0 +1,13 @@
+{
+  "itemGroup.arcanesurvival.main": "Arcane Survival",
+  "item.arcanesurvival.mana_crystal": "Mana Crystal",
+  "item.arcanesurvival.fire_staff": "Fire Staff",
+  "item.arcanesurvival.ice_staff": "Ice Staff",
+  "item.arcanesurvival.lightning_staff": "Lightning Staff",
+  "item.arcanesurvival.wind_staff": "Wind Staff",
+  "item.arcanesurvival.heal_staff": "Healing Staff",
+  "item.arcanesurvival.medkit": "Medkit",
+  "item.arcanesurvival.energy_ration": "Energy Ration",
+  "block.arcanesurvival.crystal_ore": "Mana Crystal Ore",
+  "block.arcanesurvival.crystal_block": "Block of Mana Crystal"
+}
